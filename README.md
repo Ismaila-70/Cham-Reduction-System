@@ -71,8 +71,8 @@ python3 crs_experiments.py
 
 Ismaila Cham  
 Computer Science Student  
-GitHub: *(add your GitHub username)*  
-Email: *(add your email)*
+GitHub: *(Ismaila-70)*  
+Email: *(ismailacham1@icloud.com)*
 
 ---
 
